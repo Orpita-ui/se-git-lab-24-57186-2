@@ -1,0 +1,10 @@
+Card Serial: T-01
+
+User Story:
+As a receptionist, I want to log in and log out
+of my account, so that I can securely access
+and leave the receptionist dashboard.
+
+Acceptance Criteria:
+1. The system verifies my credentials.
+2. The system allows successful login and logout.
