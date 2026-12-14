@@ -1,3 +1,8 @@
+## T-01: Login and Logout
+
+- Receptionist authentication.
+- Secure access to the receptionist dashboard.
+- Login and logout functionality.
 # Project Features
 
 1. Receptionist Login and Logout
