@@ -1,3 +1,6 @@
+## T-01 Update
+- Added receptionist login and logout user story.
+- Documented acceptance criteria.
 # Changelog
 
 ## Initial Release
