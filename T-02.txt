@@ -1,0 +1,12 @@
+Feature T-02: Register New Patients
+
+Description:
+The system allows receptionists to register new patients.
+
+Requirements:
+1. Enter patient information.
+2. Validate the entered information.
+3. Save the patient information successfully.
+
+Expected Result:
+New patient information is validated and saved successfully.
